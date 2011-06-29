@@ -1,4 +1,5 @@
 FXForm supports two levels of styling:
+
 * A global style for all forms used in your application
 * A local style for each form
 
