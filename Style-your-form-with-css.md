@@ -5,10 +5,10 @@ FXForm supports two levels of styling:
 ## Global style
 The default FXForm skin defines the following classes
 <table>
-    <th>
-        <td>Class name</td>
-        <td>Applied to</td>
-    </th>
+    <tr>
+        <th>Class name</th>
+        <th>Applied to</th>
+    </tr>
     <tr>
         <td>form-label</td>
         <td>field labels</td>
