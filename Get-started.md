@@ -2,16 +2,17 @@
 
 FXForm2 is a library providing dynamic JavaFX 2.0 form generation.
 
-How does it work?  
+## Create your first form in 5 seconds:
   
+    MyBean myBean = new MyBean(); // get an instance of the bean to be edited
     Node fxForm = new FXForm(myBean);  // create the FXForm node for your bean
     root.getChildren.add(fxForm);  // add it to your scene graph
     
 That's it!
-##Features
-Main features include  
-* CSS support  
-* Bean Validation handling (JSR 303)  
-* Fields reordering and filtering  
-* Tooltips  
-* Localization  
+
+## What's next?
+* [[Style your form with CSS]]
+* [[i18n]]
+* [[Add Tooltips]]
+* [[Add field validation (JSR 303)]]
+* [[Fields reordering and filtering]]
