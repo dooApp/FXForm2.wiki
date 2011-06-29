@@ -4,6 +4,7 @@ FXForm supports two levels of styling:
 * A local style for each form
 
 ## Global style
+### Classes
 The default FXForm skin defines the following classes
 <table>
     <tr>
@@ -31,3 +32,31 @@ The default FXForm skin defines the following classes
         <td>the form background</td>
     </tr>
 </table>
+### Example
+
+    .form-label {
+        -fx-font-size: 20;
+    }
+    
+    .form-editor {
+        -fx-font-size: 20;
+    }
+    
+    .form-title {
+        -fx-font-size: 20;
+        -fx-text-fill: dimgray;
+    }
+    
+    .form-tooltip {
+        -fx-font-size: 11;
+        -fx-text-fill: gray;
+    }
+    
+    .form-content-box {
+        -fx-background-color : linear (0%,0%) to (0%,20%) stops (0%, rgba(225,225,225,1)) (100%, white);
+        -fx-background-radius : 5, 5, 5, 5;
+        -fx-border-color: linear (0%,0%) to (0%,20%) stops (0%, dimgray) (100%, white);
+        -fx-border-radius: 5;
+    }
+
+ ## Local style
