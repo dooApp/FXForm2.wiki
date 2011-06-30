@@ -1,8 +1,8 @@
 # Fields validation
 
-FXForm tries to load a [ValidatorFactory](http://jackson.codehaus.org/javadoc/bean-validation-api/1.0/javax/validation/ValidatorFactory.html) using the [Validation.buildDefaultValidatorFactory()](http://jackson.codehaus.org/javadoc/bean-validation-api/1.0/index.html?javax/validation/Validation.html).
+FXForm uses the **JSR-303 Bean Validation API** for JavaBean validation. 
 
-When the user edits the form, FXForm will check the edited field against the new input value. If some constraints are violated, they will be displayed to the user and **the model value won't be updated**.
+FXForm tries to load a [ValidatorFactory](http://jackson.codehaus.org/javadoc/bean-validation-api/1.0/javax/validation/ValidatorFactory.html) using the [Validation.buildDefaultValidatorFactory()](http://jackson.codehaus.org/javadoc/bean-validation-api/1.0/index.html?javax/validation/Validation.html). When the user edits the form, FXForm will check the edited field against the new input value. If some constraints are violated, they will be displayed to the user and **the model value won't be updated**.
 
 # Defining constraints on JavaFX 2.0 properties
 
