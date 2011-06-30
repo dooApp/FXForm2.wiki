@@ -12,7 +12,6 @@ That's it!
 
 ## What's next?
 * [[Style your form with CSS]]
-* [[i18n]]
-* [[Add Tooltips]]
+* [[i18n and tooltips]]
 * [[Add field validation (JSR 303)]]
 * [[Fields reordering and filtering]]
