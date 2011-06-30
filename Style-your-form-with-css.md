@@ -35,6 +35,10 @@ The default FXForm skin defines the following classes
         <td>the form background</td>
         <td>form-content-box</td>
     </tr>
+    <tr>
+        <td>constraint violation</td>
+        <td>coming soon :)</td>
+    </tr>
 </table>
 
 ### Example
@@ -86,6 +90,10 @@ where _field-name_ is the name of the field as defined in the bean.
     <tr>
         <td>tooltip</td>
         <td>field-name-form-tooltip</td>
+    </tr>
+    <tr>
+        <td>constraint violation</td>
+        <td>coming soon :)</td>
     </tr>
 </table>
 
