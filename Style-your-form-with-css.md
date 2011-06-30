@@ -1,35 +1,42 @@
 FXForm defines CSS classes and IDs for most form components, so that they can be easily styled:
 ![Anatomy of a form](http://dooapp.github.com/FXForm2/components.png)
 
-## Global style
-### Classes
+## CSS files
+
+CSS files defining the styles must be added to the scene. For each form, FXForm will automatically try to load a corresponding CSS file whose directory and name matches the package and name of the class using the form.
+
+## Classes
+
 The default FXForm skin defines the following classes
+
 <table>
     <tr>
-        <th>Class name</th>
-        <th>Applied to</th>
+        <th>Component</th>
+        <th>Class</th>
     </tr>
     <tr>
-        <td>form-label</td>
         <td>labels</td>
+        <td>form-label</td>
+
     </tr>
     <tr>
-        <td>form-editor</td>
         <td>editors</td>
+        <td>form-editor</td>
     </tr>
     <tr>
-        <td>form-tooltip</td>
         <td>tooltips</td>
+        <td>form-tooltip</td>
     </tr>
     <tr>
-        <td>form-title</td>
         <td>the title of the form</td>
+        <td>form-title</td>
     </tr>
     <tr>
-        <td>form-content-box</td>
         <td>the form background</td>
+        <td>form-content-box</td>
     </tr>
 </table>
+
 ### Example
 
     .form-label {
@@ -57,4 +64,37 @@ The default FXForm skin defines the following classes
         -fx-border-radius: 5;
     }
 
- ## Local style
+## ID
+
+If you need to finer tune the style of a single field label or editor you can access it using their id selector:
+
+where _field-name_ is the name of the field as defined in the bean.
+
+<table>
+    <tr>
+        <th>Component</th>
+        <th>ID</th>
+    </tr>
+    <tr>
+        <td>label</td>
+        <td>field-name-form-label</td>
+    </tr>
+    <tr>
+        <td>editor</td>
+        <td>field-name-form-editor</td>
+    </tr>
+    <tr>
+        <td>tooltip</td>
+        <td>field-name-form-tooltip</td>
+    </tr>
+</table>
+
+### Example
+
+    #lucky-form-label {
+        -fx-text-fill: blue;
+    }
+    
+    #name-form-editor {
+        -fx-text-fill: green;
+    }
