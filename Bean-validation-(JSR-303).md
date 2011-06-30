@@ -1,4 +1,4 @@
-# Fields validation
+# Bean validation
 
 FXForm uses the **JSR-303 Bean Validation API** for JavaBean validation. 
 
