@@ -1,7 +1,5 @@
-FXForm supports two levels of styling:
-
-* A global style for all forms used in your application
-* A local style for each form
+FXForm defines CSS classes and IDs for most form components, so that they can be easily styled:
+![Anatomy of a form](http://dooapp.github.com/FXForm2/components.png)
 
 ## Global style
 ### Classes
@@ -13,15 +11,15 @@ The default FXForm skin defines the following classes
     </tr>
     <tr>
         <td>form-label</td>
-        <td>field labels</td>
+        <td>labels</td>
     </tr>
     <tr>
         <td>form-editor</td>
-        <td>field editors</td>
+        <td>editors</td>
     </tr>
     <tr>
         <td>form-tooltip</td>
-        <td>field tooltips</td>
+        <td>tooltips</td>
     </tr>
     <tr>
         <td>form-title</td>
