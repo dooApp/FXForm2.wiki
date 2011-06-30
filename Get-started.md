@@ -13,5 +13,5 @@ That's it!
 ## What's next?
 * [[Style your form with CSS]]
 * [[i18n and tooltips]]
-* [[Add field validation (JSR 303)]]
+* [[Bean-validation-(JSR-303)]]
 * [[Fields reordering and filtering]]
