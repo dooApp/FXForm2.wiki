@@ -1,5 +1,3 @@
-You need to add the FXForm2 core library as dependency to your project.
-
 #### maven
 The FXForm2 library is available in the [Sonatype OSS repository](https://oss.sonatype.org/content/repositories/snapshots/com/dooapp/fxform2/FXForm2/).
 
