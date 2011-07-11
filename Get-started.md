@@ -3,6 +3,10 @@
 FXForm2 is a library providing dynamic JavaFX 2.0 form generation.
 
 ## Create your first form in 5 seconds:
+
+### [[Add FXForm to your project dependencies]]
+
+### Get your FXForm!
   
     MyBean myBean = new MyBean(); // get an instance of the bean to be edited
     Node fxForm = new FXForm(myBean);  // create the FXForm node for your bean
