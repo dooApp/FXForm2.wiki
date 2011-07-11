@@ -4,7 +4,7 @@ FXForm2 is a library providing dynamic JavaFX 2.0 form generation.
 
 ## Create your first form in 5 seconds:
 
-### Add FXForm to your project dependencies
+### Add FXForm2 to your project dependencies
 You need to add the FXForm2 core library to your project dependencies: [[Add FXForm2 to your project dependencies]] 
 
 ### Get your FXForm!
