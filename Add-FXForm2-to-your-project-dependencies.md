@@ -9,7 +9,7 @@ The FXForm2 library is available in the [Sonatype OSS repository](https://oss.so
 
 _**Note 1**: FXForm2 requires the JavaFX runtime to compile. Since the jfxrt.jar is not available in a maven repository yet, you have to install it manually in your local repository running the following command from your JavaFX installation directory:_
 
-    mvn install:install-file -DartifactId=jfxrt -DgroupId=com.sun -DgeneratePom=true -Dpackaging=jar -Dversion=2.0-SNAPSHOT -Dfile=jfxrt.jar
+    mvn install:install-file -DartifactId=javafx-runtime -DgroupId=com.oracle -DgeneratePom=true -Dpackaging=jar -Dversion=2.0-beta -Dfile=jfxrt.jar
 
 _**Note 2**: Since FXForm2 is not sync'd yet with the Maven Central Repository, make sure that the Sonatype OSS snapshot repository is defined in your settings.xml or in your project pom.xml:_
 
