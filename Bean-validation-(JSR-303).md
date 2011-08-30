@@ -1,8 +1,21 @@
 # Bean validation
 
-FXForm uses the **JSR-303 Bean Validation API** for JavaBean validation. 
+FXForm2 uses the **JSR-303 Bean Validation API** for JavaBean validation. 
 
-FXForm tries to load a [ValidatorFactory](http://jackson.codehaus.org/javadoc/bean-validation-api/1.0/javax/validation/ValidatorFactory.html) using the [Validation.buildDefaultValidatorFactory()](http://jackson.codehaus.org/javadoc/bean-validation-api/1.0/index.html?javax/validation/Validation.html). When the user edits the form, FXForm will check the edited field against the new input value. If some constraints are violated, they will be displayed to the user and **the model value won't be updated**.
+FXForm2 is independent of the JSR-303 implementation.
+FXForm2 tries to load a [ValidatorFactory](http://jackson.codehaus.org/javadoc/bean-validation-api/1.0/javax/validation/ValidatorFactory.html) using the [Validation.buildDefaultValidatorFactory()](http://jackson.codehaus.org/javadoc/bean-validation-api/1.0/index.html?javax/validation/Validation.html). 
+
+**If no implementation can be found in the classpath, bean validation won't be enabled.**
+
+_If you are using maven you can easily provide the hibernate implementation by adding the following dependency to your project pom:_
+
+    <dependency>
+        <groupId>org.hibernate</groupId>
+        <artifactId>hibernate-validator</artifactId>
+        <version>4.1.0.Final</version>
+    </dependency>
+
+When the user edits the form, FXForm2 will check the edited field against the new input value. If some constraints are violated, they will be displayed to the user and **the model value won't be updated**.
 
 # Defining constraints on JavaFX 2.0 properties
 
