@@ -21,3 +21,10 @@ That's it!
 * [[Bean-validation-(JSR-303)]]
 * [[Fields reordering and filtering]]
 * [Change the skin](Skin)
+
+You can also checkout the source code of the demo module, run the demo with maven and have a closer look at the source code to see how to use FXForm2 features!
+
+    cd FXForm2/
+    mvn clean install
+    cd demo
+    mvn exec:java
