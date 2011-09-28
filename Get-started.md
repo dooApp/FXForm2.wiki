@@ -20,3 +20,4 @@ That's it!
 * [[i18n and tooltips]]
 * [[Bean-validation-(JSR-303)]]
 * [[Fields reordering and filtering]]
+* [Change the skin](Skin)
