@@ -3,7 +3,7 @@ The FXForm2 library is available in the [Maven Central](http://mvnrepository.com
 
     <dependency>
         <groupId>com.dooapp.fxform2</groupId>
-        <artifactId>FXForm2</artifactId>
+        <artifactId>core</artifactId>
         <version>0.0.4</version>
     </dependency>
 
