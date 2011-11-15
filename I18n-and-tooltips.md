@@ -19,7 +19,12 @@ FXForms uses resource bundles for internationalization and defining tooltips. Wh
     <tr>
         <td>tooltips</td>
         <td>field-name-tooltip</td>
+    </tr>   
+    <tr>
+        <td>prompt-text</td>
+        <td>field-name-prompt</td>
     </tr>
+
 </table>
 
 # Sample
@@ -37,6 +42,7 @@ com/dooapp/Demo_fr.properties
 
     name-label=Votre nom
     name-tooltip=Merci de choisir un nom sympa
+    name-prompt=Votre nom
     letter-label=Une lettre
     letter-tooltip=Ne pas mettre n'importe quoi
     age-label=Votre age
