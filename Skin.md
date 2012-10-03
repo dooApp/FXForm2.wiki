@@ -1,6 +1,11 @@
 # Skin
 
-FXForm2 control can be customized by using skins. FXForm2 comes with some default skins: **Default** and **Inline**. You can also implement your own skin.
+FXForm2 control can be customized by using skins. FXForm2 comes with three default skins: 
+* **Default skin** 
+* **Inline skin**
+* **FXML skin**
+
+You can also implement your own skin.
 
 ## Default skin
 
@@ -14,6 +19,14 @@ FXForm2 control can be customized by using skins. FXForm2 comes with some defaul
 
 ![Default skin](http://dooapp.github.com/FXForm2/fxform_inline_skin.jpg)
 
+## FXML skin
+
+The FXML skin allows you to design your form in FXML. FXForm then retrieves nodes using their ids and bind them to your bean. See [Style your form with css](https://github.com/dooApp/FXForm2/wiki/Style-your-form-with-css) to know how the mapping is done between a model field and a node id.
+
+    fxForm.setSkin(new FXMLSkin(fxForm, fxml_url))
+
+![FXML skin](http://dooapp.github.com/FXForm2/fxform_fxml_skin.jpg)
+
 ## Custom skins
 
 To implement your own skin, extend the class [FXFormSkin](https://github.com/dooApp/FXForm2/blob/master/core/src/main/java/com/dooapp/fxform/view/FXFormSkin.java).
@@ -24,12 +37,13 @@ Basically, you have to override three methods:
 
 This method returns the Node used for the skin representing the whole form.
 
-`protected void addControllers(List<ElementController> controllers)`
+`protected ElementNodes createElementNodes(Element element)`
 
-This method is called each time fields are added to the form. It's the right place to layout the nodes for the corresponding field in the root node created previously. Access the individual field nodes (label, editor, constraint and tooltip) by the matching `getLabel`, `getEditor`, `getTooltip`, `getConstraint` methods and put them at the place you want in your form.
+This method is called for each element in the form. In this method you have to create the nodes for your element (label, editor, tooltip, constraint) and returned them in a ElementNodes object. It's also the right place to add these nodes to your skin.
+You can create the element nodes by calling the matching `getLabel`, `getEditor`, `getTooltip`, `getConstraint` methods and put them at the place you want in your form. These methods will delegate the node construction to the node factories passed to FXForm.
 
-`protected void removeControllers(List<ElementController> controllers)`
+`protected void deleteElementNodes(ElementNodes elementNodes)`
 
-This method is called each time some fields should be removed from the form. Make sure you remove all nodes you added in the `addControllers` method for the concerned fields.
+This method is called each time an element is removed from the form. Make sure you remove all nodes you added in the `createElementNodes` method from your skin.
 
 _Also have a look a the default implementations to see some skin examples: [DefaultSkin](https://github.com/dooApp/FXForm2/blob/master/core/src/main/java/com/dooapp/fxform/view/skin/DefaultSkin.java) and [InlineSkin](https://github.com/dooApp/FXForm2/blob/master/core/src/main/java/com/dooapp/fxform/view/skin/InlineSkin.java)_
