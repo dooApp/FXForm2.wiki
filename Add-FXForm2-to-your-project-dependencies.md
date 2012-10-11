@@ -4,15 +4,11 @@ The FXForm2 library is available in the [Maven Central](http://mvnrepository.com
     <dependency>
         <groupId>com.dooapp.fxform2</groupId>
         <artifactId>core</artifactId>
-        <version>0.1.7</version>
+        <version>0.2.0</version>
     </dependency>
 
-_**Note 1**: FXForm2 requires the JavaFX runtime to compile. Since the jfxrt.jar is not available in a maven repository yet, you have to install it manually in your local repository running the following command from your JavaFX installation directory:_
-
-    mvn install:install-file -DartifactId=javafx-runtime -DgroupId=com.oracle -DgeneratePom=true -Dpackaging=jar -Dversion=2.0-beta -Dfile=jfxrt.jar
-
 #### others
-[Download](http://repo1.maven.org/maven2/com/dooapp/fxform2/core/0.1.7/core-0.1.7.jar) the latest version of the core library and add it manually to your project dependencies.
+[Download](http://repo1.maven.org/maven2/com/dooapp/fxform2/core/0.2.0/core-0.2.0.jar) the latest version of the core library and add it manually to your project dependencies.
 
 FXForm2 uses some external libs that you will also have to add to your classpath:
 - slf4j api [Download slf4j-api 1.6.1](http://repo1.maven.org/maven2/org/slf4j/slf4j-api/1.6.1/slf4j-api-1.6.1.jar)
