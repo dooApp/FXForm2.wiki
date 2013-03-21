@@ -28,7 +28,7 @@ The DefaultFactoryProvider can be customized to add support for new type of elem
 You have two way to configure the DefaultFactoryProvider
 
 #### The static way
-```
+```java
 DefaultFactoryProvider.addGlobalFactory(myHandler, myFactory)
 ```
 * **myHandler** is the ElementHandler performing the matching between a given element and myFactory
@@ -36,7 +36,7 @@ DefaultFactoryProvider.addGlobalFactory(myHandler, myFactory)
 This static configuration can be used to configure all forms created after that.
 
 #### The local way
-```
+```java
 DefaultFactoryProvider provider = new DefaultFactoryProvider();
 provider.addFactory(myHandler, myFactory);
 ```
