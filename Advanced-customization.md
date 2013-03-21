@@ -26,11 +26,17 @@ FXForm2 uses 4 different factory providers for each kind of node (label, editor,
 The DefaultFactoryProvider can be customized to add support for new type of elements or to customize the factories used for the default types.
 
 You have two way to configure the DefaultFactoryProvider
+
 #### The static way
-`DefaultFactoryProvider.addGlobalFactory(myHandler, myFactory)`
+```
+DefaultFactoryProvider.addGlobalFactory(myHandler, myFactory)
+```
 * **myHandler** is the ElementHandler performing the matching between a given element and myFactory
 * **myFactory** is your factory that should be used when the handler matches
 This static configuration can be used to configure all forms created after that.
+
 #### The local way
-`DefaultFactoryProvider provider = new DefaultFactoryProvider();
-provider.addFactory(myHandler, myFactory);`
+```
+DefaultFactoryProvider provider = new DefaultFactoryProvider();
+provider.addFactory(myHandler, myFactory);
+```
