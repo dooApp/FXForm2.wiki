@@ -9,7 +9,7 @@ You are at the right place if you want to :
 ### The FactoryProvider
 Almost all nodes used in FXForm2 are created using [FactoryProvider](https://github.com/dooApp/FXForm2/blob/master/core/src/main/java/com/dooapp/fxform/view/factory/FactoryProvider.java). A FactoryProvider is responsible for providing factories for all elements in your form.
 
-FXForm2 uses 4 different factory providers for each kind of node (label, editor, tooltip, constraint messages). These providers have default values that should match almost all of your needs. However, you can use any FactoryProvider you want for each kind if you need, using the appropriate setters in [https://github.com/dooApp/FXForm2/blob/master/core/src/main/java/com/dooapp/fxform/FXForm.java](FXForm).
+FXForm2 uses 4 different factory providers for each kind of node (label, editor, tooltip, constraint messages). These providers have default values that should match almost all of your needs. However, you can use any FactoryProvider you want for each kind if you need, using the appropriate setters in [FXForm](https://github.com/dooApp/FXForm2/blob/master/core/src/main/java/com/dooapp/fxform/FXForm.java).
 
 <table>
     <tr>
