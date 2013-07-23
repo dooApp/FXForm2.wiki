@@ -37,7 +37,7 @@ The default FXForm skin defines the following classes
     </tr>
     <tr>
         <td>constraint violation</td>
-        <td>coming soon :)</td>
+        <td>form-constraint</td>
     </tr>
 </table>
 
@@ -59,6 +59,15 @@ The default FXForm skin defines the following classes
     .form-tooltip {
         -fx-font-size: 11;
         -fx-text-fill: gray;
+    }
+
+    .form-constraint .label {
+        -fx-font-size: 20;
+        -fx-text-fill: red;
+    }
+
+    .form-constraint ImageView {
+        -fx-image: url("myWarning.jpg");
     }
     
     .form-content-box {
