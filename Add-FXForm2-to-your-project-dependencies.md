@@ -4,11 +4,11 @@ The FXForm2 library is available in the [Maven Central](http://mvnrepository.com
     <dependency>
         <groupId>com.dooapp.fxform2</groupId>
         <artifactId>core</artifactId>
-        <version>0.2.2</version>
+        <version>0.2.3</version>
     </dependency>
 
 #### others
-[Download](http://repo1.maven.org/maven2/com/dooapp/fxform2/core/0.2.2/core-0.2.2.jar) the latest version of the core library and add it manually to your project dependencies.
+[Download](http://repo1.maven.org/maven2/com/dooapp/fxform2/core/0.2.3/core-0.2.3.jar) the latest version of the core library and add it manually to your project dependencies.
 
 To enable bean validation, FXForm2 requires some external libs that you will also have to add to your classpath:
 - javax.validation.validation-api [Download validation-api 1.0.0.GA](http://repo1.maven.org/maven2/javax/validation/validation-api/1.0.0.GA/validation-api-1.0.0.GA.jar)
