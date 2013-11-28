@@ -40,3 +40,11 @@ This static configuration can be used to configure all forms created after that.
 DefaultFactoryProvider provider = new DefaultFactoryProvider();
 provider.addFactory(myHandler, myFactory);
 ```
+
+## Adapters: Customizing bindings in FXForm2
+
+FXForm2 uses an Adapter to convert the data between a bean property and the property of the Node used in the view. Let's say you have a DoubleProperty in your bean and this property is bound to a TextField in the view. The TextField represents its content through a StringProperty. So FXForm has to know how the convert data between a DoubleProperty and a StringProperty.
+
+To achieve this, FXForms use an AdapterProvider, which is responsible for providing the Adapter that can convert data between two properties type.
+
+The default implementation of the AdapterProvider is the DefaultAdapterProvider which can be customized using the static method addGlobalAdapter and the instance method addAdapter to provide your own adapters. This can be your case if the type of your property is not in the default list of properties supported by FXForm or if you use a custom node to edit this property. This can also be used to customized the formatting and parsing for numbers for example.
