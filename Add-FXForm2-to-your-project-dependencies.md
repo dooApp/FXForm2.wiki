@@ -4,7 +4,7 @@ The FXForm2 library is available in the [Maven Central](http://mvnrepository.com
     <dependency>
         <groupId>com.dooapp.fxform2</groupId>
         <artifactId>core</artifactId>
-        <version>2.2.4</version> <!-- Note: For JavaFX 8, use 8.0.2 -->
+        <version>2.2.4</version> <!-- Note: For JavaFX 8, use 8.0.1 -->
     </dependency>
 
 #### others
