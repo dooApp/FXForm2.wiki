@@ -11,7 +11,7 @@ You need to add the FXForm2 core library to your project dependencies: [[Add FXF
   
     MyBean myBean = new MyBean(); // get an instance of the bean to be edited
     Node fxForm = new FXForm(myBean);  // create the FXForm node for your bean
-    root.getChildren.add(fxForm);  // add it to your scene graph
+    root.getChildren().add(fxForm);  // add it to your scene graph
     
 That's it!
 
