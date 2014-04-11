@@ -12,7 +12,7 @@ _If you are using maven you can easily provide the hibernate implementation by a
     <dependency>
         <groupId>org.hibernate</groupId>
         <artifactId>hibernate-validator</artifactId>
-        <version>4.1.0.Final</version>
+        <version>5.0.3.Final</version>
     </dependency>
 
 When the user edits the form, FXForm2 will check the edited field against the new input value. If some constraints are violated, they will be displayed to the user and **the model value won't be updated**.
