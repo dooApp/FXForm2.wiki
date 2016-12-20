@@ -10,7 +10,7 @@ You can define your own filters by implementing the `FieldFilter` interface. How
 
 The `ExcludeFilter` is used to prevent fields from being included in the form. Specify the name of the fields to exclude to the filter instance:
 
-    fxForm.addFilters(new ExcludeFilter(new String[]{"age", "mail"}));
+    fxForm.addFilters(new ExcludeFilter("age", "mail"));
 
 ### Exclude annotation
 
@@ -29,11 +29,11 @@ You can also simply exclude fields from the form by annotating theml with the **
 
 The `IncludeFilter` is used to specify a list of fields to be included in the form. All other fields will be excluded. Specify the name of the fields to be included to the filter instance:
 
-    fxForm.addFilters(new IncludeFilter(new String[]{"age", "mail"}));
+    fxForm.addFilters(new IncludeFilter("age", "mail"));
 
 ### Reorder
 
 
 The `ReorderFilter` is used to reorder the fields of the form. Specify the name of the fields in the order you want to see them in your form. Fields that are not targeted in this list will be added at the end of the form.
 
-    fxForm.addFilters(new ReorderFilter(new String[]{"age", "mail"}));
+    fxForm.addFilters(new ReorderFilter("age", "mail"));
