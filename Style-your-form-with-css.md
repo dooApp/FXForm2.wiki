@@ -115,3 +115,9 @@ where _field-name_ is the name of the field as defined in the bean.
     #name-form-editor {
         -fx-text-fill: green;
     }
+
+### How to retrieve a specific node of the form
+
+Using the id assigned by FXForm to the form nodes, you can retrieve those nodes using the lookup method :
+
+`TextField nameTextField = (TextField) fxForm.lookup("#name-form-editor"); `
