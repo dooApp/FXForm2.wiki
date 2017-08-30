@@ -42,3 +42,5 @@ Example:
         }
     
     }
+
+For more informations about validation with FXForm2 (class level constraints, strict and warning constraints) see this blog post : http://blog.dooapp.com/2013/11/fxform-two-releases-and-lot-of-new.html
