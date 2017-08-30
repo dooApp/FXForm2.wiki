@@ -17,9 +17,9 @@ _If you are using maven you can easily provide the hibernate implementation by a
 
 When the user edits the form, FXForm2 will check the edited field against the new input value. If some constraints are violated, they will be displayed to the user and **the model value won't be updated**.
 
-# Defining constraints on JavaFX 2.0 properties
+# Defining constraints on JavaFX properties
 
-Until now no library implements constraints for JavaFX 2.0 properties such as [StringProperty](http://download.oracle.com/javafx/2.0/api/javafx/beans/property/StringProperty.html)or [IntegerProperty](http://download.oracle.com/javafx/2.0/api/javafx/beans/property/IntegerProperty.html).
+Until now no library implements constraints for JavaFX properties such as [StringProperty](http://download.oracle.com/javafx/2.0/api/javafx/beans/property/StringProperty.html)or [IntegerProperty](http://download.oracle.com/javafx/2.0/api/javafx/beans/property/IntegerProperty.html).
 
 However, you can easily use [Property-level constraints](http://docs.jboss.org/hibernate/stable/validator/reference/en-US/html/validator-usingvalidator.html#d0e301) for these fields.
 
