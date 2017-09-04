@@ -14,7 +14,6 @@ FXForms uses resource bundles for internationalization and defining tooltips. Wh
     <tr>
         <td>labels</td>
         <td>field-name-label</td>
-
     </tr>
     <tr>
         <td>tooltips</td>
