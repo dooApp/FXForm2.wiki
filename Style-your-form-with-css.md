@@ -17,7 +17,6 @@ The default FXForm skin defines the following classes
     <tr>
         <td>labels</td>
         <td>form-label</td>
-
     </tr>
     <tr>
         <td>editors</td>
