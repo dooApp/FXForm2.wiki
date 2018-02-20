@@ -38,6 +38,10 @@ The default FXForm skin defines the following classes
         <td>constraint violation</td>
         <td>form-constraint</td>
     </tr>
+    <tr>
+        <td>global constraint violation</td>
+        <td>global-form-constraint</td>
+    </tr>
 </table>
 
 ### Example
@@ -102,6 +106,10 @@ where _field-name_ is the name of the field as defined in the bean.
     <tr>
         <td>constraint violation</td>
         <td>field-name-form-constraint</td>
+    </tr>
+    <tr>
+        <td>global constraint violation</td>
+        <td>global-form-constraint</td>
     </tr>
 </table>
 
