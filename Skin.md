@@ -21,9 +21,42 @@ You can also implement your own skin.
 
 ## FXML skin
 
-The FXML skin allows you to design your form in FXML. FXForm then retrieves nodes using their ids and bind them to your bean. See [Style your form with css](https://github.com/dooApp/FXForm2/wiki/Style-your-form-with-css) to know how the mapping is done between a model field and a node id.
+The FXML skin allows you to design your form in FXML. 
 
     fxForm.setSkin(new FXMLSkin(fxForm, fxml_url))
+
+FXForm then retrieves nodes using their ids and bind them to your bean. You can either use CSS id ou fx:id to bind the nodes in the FXML to the form.
+
+### CSS id binding
+
+**Note : This is the historical way to map nodes between the FXML and the form. However this approach might fail in some cases, see [#170](https://github.com/dooApp/FXForm2/issues/170).**
+
+See [Style your form with css](https://github.com/dooApp/FXForm2/wiki/Style-your-form-with-css) to know how the mapping is done between a model field and a node id.
+
+### fx:id binding
+
+This is the recommended approach. Define the fx:id of the nodes that need to be bound to the form using the following syntax where fieldName is the name of the field as defined in the bean.
+
+<table>
+    <tr>
+        <th>Component</th>
+        <th>fx:id</th>
+    </tr>
+    <tr>
+        <td>labels</td>
+        <td>fx:id=fieldNameFormLabel</td>
+    </tr>
+    <tr>
+        <td>editors</td>
+        <td>fx:id=fieldNameFormEditor</td>
+    </tr>
+    <tr>
+        <td>tooltips</td>
+        <td>fx:id=fieldNameFormTooltip</td>
+    </tr>
+</table>
+
+
 
 ![FXML skin](http://dooapp.github.com/FXForm2/fxform_fxml_skin.jpg)
 
